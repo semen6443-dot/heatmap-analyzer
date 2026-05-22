@@ -200,7 +200,7 @@ function updateBtn() {
 document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => c.classList.toggle('active')));
 
 async function runAnalysis() {
-  const apiKey = document.getElementById('api-key-input').value.trim() || localStorage.getItem('gemini_key') || '';
+  const apiKey = document.getElementById('api-key-input').value.trim() || const apiKey = 'AIzaSyAWNJ5uGlhpfXiziK2pZrl8wJBSyI2VTHw'; || '';
   if (!apiKey) { alert('Будь ласка, введіть API ключ вгорі сторінки'); return; }
 
   const btn = document.getElementById('run-btn');
